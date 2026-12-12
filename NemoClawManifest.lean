@@ -25,8 +25,9 @@
 --           .is_some_and(|other| other.starts_with(prefix.as_str()))
 --   }
 --
--- That is one binary search per name; the first candidate is the only one that
--- can start with the prefix. This file proves the check and the predicate are
+-- That is one binary search per name; the first name at or after the prefix is
+-- the only one that needs checking: if it does not start with the prefix, no
+-- later name does. This file proves the check and the predicate are
 -- equivalent:
 --
 --   find?_prefix : a sorted set's first name at or after p starts with p,

@@ -35,8 +35,9 @@ for name in &seen {
 }
 ```
 
-One binary search per name. The first candidate is the only one that can start
-with the prefix, so no other name needs checking.
+One binary search per name. The first name at or after the prefix is the only
+one that needs checking: if it does not start with the prefix, no later name
+does.
 
 ## The proof
 
@@ -59,7 +60,7 @@ Theorems, with no `sorry`:
 
 The range lookup is the prefix-interval search of a trie (E. Fredkin, "Trie
 Memory," *Communications of the ACM*, 1960): a sorted set's first element at or
-after a prefix is the only candidate in that prefix's interval.
+after a prefix is the only element that needs checking.
 
 ## Build
 
