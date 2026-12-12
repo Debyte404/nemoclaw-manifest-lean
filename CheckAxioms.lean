@@ -1,3 +1,6 @@
+-- SPDX-FileCopyrightText: Copyright (c) 2026 Debyte404
+-- SPDX-License-Identifier: Apache-2.0
+
 import NemoClawManifest
 
 open NemoClaw.Manifest

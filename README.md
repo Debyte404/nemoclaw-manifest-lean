@@ -77,3 +77,9 @@ The proof covers the equivalence of the predicate and the scan, not the Rust
 code, the UTF-8 encoding, or the surrounding validation. The range search uses
 the `BTreeSet`'s sorted order; the proof assumes the sorted, duplicate-free set
 the first validation loop builds.
+
+## License and attribution
+
+The proof is Copyright (c) 2026 Debyte404 and licensed under Apache-2.0. The NemoClaw code it
+refers to is Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES and licensed under Apache-2.0.
+
