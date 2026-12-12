@@ -1,0 +1,6 @@
+name = "nemoclaw-lean"
+version = "0.1.0"
+defaultTargets = ["NemoClawManifest"]
+
+[[lean_lib]]
+name = "NemoClawManifest"
